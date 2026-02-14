@@ -1,0 +1,14 @@
+{
+  "name": "drqr-nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.17.5"
+  }
+}
